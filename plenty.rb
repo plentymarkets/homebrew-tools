@@ -5,7 +5,7 @@
 class Plenty < Formula
   desc ""
   homepage "https://github.com/plentymarkets/homebrew-tools"
-  version "1.39.0"
+  version "1.40.0"
 
   depends_on "gh"
   depends_on "jq"
@@ -14,8 +14,8 @@ class Plenty < Formula
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://brew-proxy.eks-114-1.plenty.rocks/plenty/v1.39.0/plenty_1.39.0_Darwin_amd64.tar.gz"
-    sha256 "f3e66e68fee5bd34eaf6598648d5531b7bff9af83f6db29c2d0d0f3f909e270f"
+    url "https://brew-proxy.eks-114-1.plenty.rocks/plenty/v1.40.0/plenty_1.40.0_Darwin_amd64.tar.gz"
+    sha256 "67d39f2dddc9adec93938018cfbd7617dd8bfcbf2aac2c059426bc801961b44b"
 
     define_method(:install) do
       bin.install "plenty"
@@ -24,8 +24,8 @@ class Plenty < Formula
     end
   end
   if Hardware::CPU.arm?
-    url "https://brew-proxy.eks-114-1.plenty.rocks/plenty/v1.39.0/plenty_1.39.0_Darwin_arm64.tar.gz"
-    sha256 "e191513a6538de4588007c80a0e28675b7ef0ac4a27d5f733133d74ba2f2454c"
+    url "https://brew-proxy.eks-114-1.plenty.rocks/plenty/v1.40.0/plenty_1.40.0_Darwin_arm64.tar.gz"
+    sha256 "71901d79e7f1704597e728d2d9d4f591a70cc8c11e12cd278f97df0050b1bee7"
 
     define_method(:install) do
       bin.install "plenty"
